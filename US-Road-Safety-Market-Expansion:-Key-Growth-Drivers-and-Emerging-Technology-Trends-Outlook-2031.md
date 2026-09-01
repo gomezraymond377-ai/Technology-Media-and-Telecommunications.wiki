@@ -1,5 +1,7 @@
 The Road Safety Market in the US is witnessing rising demand for AI, IoT, video analytics, and connected road infrastructure to improve traffic safety and incident response.
 
+The [Road Safety Market](https://www.theinsightpartners.com/reports/road-safety-market) size is expected to reach US$ 43.64 Billion by 2031. The market is anticipated to register a CAGR of 9.3% during 2025–2031.
+
 Get Sample PDF @ https://www.theinsightpartners.com/sample/TIPRE00006066
 
 Road Safety Market Growth Drivers
