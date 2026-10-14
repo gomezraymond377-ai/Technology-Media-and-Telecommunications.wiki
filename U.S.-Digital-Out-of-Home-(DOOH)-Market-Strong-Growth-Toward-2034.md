@@ -1,4 +1,4 @@
-The The United States DOOH industry continues to expand as businesses embrace digital signage and smart advertising networks to enhance brand visibility and customer engagement.
+The United States DOOH industry continues to expand as businesses embrace digital signage and smart advertising networks to enhance brand visibility and customer engagement.
 
 According to The Insight Partners, the [Digital Out of Home (DOOH) market](https://www.theinsightpartners.com/reports/digital-out-of-home-market-2025) size is expected to reach US$ 59.67 Billion by 2034 from US$ 24.11 Billion in 2025. The market is anticipated to register a CAGR of 10.59% during the forecast period 2026–2034.
 
